@@ -13,44 +13,19 @@ proxies:
   sni: srv-17e124.21freedom.net
   skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 02 - wspnj
-  server: 201.51.12.98
+  server: 200.169.179.233
   port: 443
   udp: true
   type: vless
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
   tls: true
   servername: vps3.nemnogogo.com
-  skip-cert-verify: true
+  skip-cert-verify: false
+  client-fingerprint: safari
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
 - name: 🇷🇺 俄罗斯 (Russia) 03 - wspnj
-  server: 147.45.175.81
-  port: 443
-  udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xssite.webredirect.org
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-ru
-- name: 🇷🇺 俄罗斯 (Russia) 04 - wspnj
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 05 - wspnj
   server: 145.249.109.248
   port: 443
   udp: true
@@ -62,28 +37,6 @@ proxies:
     public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
     short-id: 29455a3a790acbd0
   servername: mcsp.67resserv67.info
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 06 - wspnj
-  server: 195.206.235.232
-  port: 443
-  udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 07 - wspnj
-  server: 176.114.83.136
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: qmhqtjkrnwqriwdqek.fcloudservices.site
-  skip-cert-verify: false
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -93,10 +46,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - wspnj
   - 🇷🇺 俄罗斯 (Russia) 02 - wspnj
   - 🇷🇺 俄罗斯 (Russia) 03 - wspnj
-  - 🇷🇺 俄罗斯 (Russia) 04 - wspnj
-  - 🇷🇺 俄罗斯 (Russia) 05 - wspnj
-  - 🇷🇺 俄罗斯 (Russia) 06 - wspnj
-  - 🇷🇺 俄罗斯 (Russia) 07 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -105,9 +54,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - wspnj
   - 🇷🇺 俄罗斯 (Russia) 02 - wspnj
   - 🇷🇺 俄罗斯 (Russia) 03 - wspnj
-  - 🇷🇺 俄罗斯 (Russia) 04 - wspnj
-  - 🇷🇺 俄罗斯 (Russia) 05 - wspnj
-  - 🇷🇺 俄罗斯 (Russia) 06 - wspnj
-  - 🇷🇺 俄罗斯 (Russia) 07 - wspnj
 rules:
 - MATCH,PROXIES

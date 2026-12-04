@@ -18,13 +18,17 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - wspnj",
-      "server": "201.51.12.98",
+      "server": "200.169.179.233",
       "server_port": 443,
       "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
       "tls": {
         "enabled": true,
         "server_name": "vps3.nemnogogo.com",
-        "insecure": true
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
       },
       "transport": {
         "type": "grpc",
@@ -34,46 +38,6 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - wspnj",
-      "server": "147.45.175.81",
-      "server_port": 443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-      "tls": {
-        "enabled": true,
-        "server_name": "xssite.webredirect.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-ru"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - wspnj",
-      "server": "5.23.53.44",
-      "server_port": 443,
-      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
-      "tls": {
-        "enabled": true,
-        "server_name": "baza221.wba-pn.ru",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - wspnj",
       "server": "145.249.109.248",
       "server_port": 443,
       "uuid": "85efb161-05b3-4329-a061-4a9acf11cd0c",
@@ -83,52 +47,12 @@
         "server_name": "mcsp.67resserv67.info",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
           "public_key": "gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4",
           "short_id": "29455a3a790acbd0"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - wspnj",
-      "server": "195.206.235.232",
-      "server_port": 443,
-      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-      "tls": {
-        "enabled": true,
-        "server_name": "5d0319t.nl7.h1clayd.click",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
-          "short_id": "361d0dd59c70516f"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - wspnj",
-      "server": "176.114.83.136",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "qmhqtjkrnwqriwdqek.fcloudservices.site",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
         }
       }
     },
@@ -139,11 +63,7 @@
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - wspnj",
         "🇷🇺 俄罗斯 (Russia) 02 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 03 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 04 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 05 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 06 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 07 - wspnj"
+        "🇷🇺 俄罗斯 (Russia) 03 - wspnj"
       ]
     },
     {
@@ -152,11 +72,7 @@
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - wspnj",
         "🇷🇺 俄罗斯 (Russia) 02 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 03 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 04 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 05 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 06 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 07 - wspnj"
+        "🇷🇺 俄罗斯 (Russia) 03 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
