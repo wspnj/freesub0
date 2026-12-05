@@ -13,6 +13,34 @@ proxies:
   sni: 202.146.222.174
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - wspnj
+  server: 210.0.244.253
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4f802645-ef89-4ad4-8bb9-92304a7dafe5
+  tls: true
+  reality-opts:
+    public-key: LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4
+    short-id: ccbf79e34616
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - wspnj
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - wspnj
+  server: 218.102.165.5
+  port: 16706
+  udp: true
+  type: trojan
+  password: 2229a0db-0fc1-4523-bc85-94c1c8dd3b83
+  sni: hk05-z.ylxblkyndjj.sbs
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - wspnj
   server: 202.146.222.54
   port: 443
   udp: true
@@ -20,23 +48,33 @@ proxies:
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - wspnj
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - wspnj
   server: 202.146.222.29
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fwangcai2%e2%89%a1%c6%92%c3%a7
+  sni: https://t.me/wangcai2≡ƒç¿≡ƒç│
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - wspnj
-  server: 202.146.222.89
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - wspnj
+  server: 07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com
   port: 443
   udp: true
   type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.89
+  password: 3f514ea2-4662-11ed-a8bf-f23c91cfbbc9
+  sni: 07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - wspnj
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - wspnj
+  server: 152.32.254.68
+  port: 5010
+  udp: true
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: nas.aizhzo.com
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - wspnj
   server: 103.238.227.211
   port: 21004
   udp: true
@@ -48,19 +86,19 @@ proxies:
     short-id: 2f34703f16523c80
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - wspnj
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - wspnj
   server: 103.238.227.211
-  port: 21003
+  port: 21002
   udp: true
   type: vless
   uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
   tls: true
   reality-opts:
     public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: eb9539689690d35c
+    short-id: f0e6a8bb98db3efd
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - wspnj
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - wspnj
   server: 103.238.227.211
   port: 21001
   udp: true
@@ -72,28 +110,18 @@ proxies:
     short-id: b6dfd5c750351c57
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - wspnj
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - wspnj
   server: 103.238.227.211
-  port: 21002
+  port: 21003
   udp: true
   type: vless
   uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
   tls: true
   reality-opts:
     public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: f0e6a8bb98db3efd
+    short-id: eb9539689690d35c
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - wspnj
-  server: 152.32.254.68
-  port: 5010
-  udp: true
-  type: hysteria2
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  sni: nas.aizhzo.com
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
 proxy-groups:
 - name: PROXIES
   type: select
@@ -108,6 +136,9 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 07 - wspnj
   - 🇭🇰 中国香港 (Hong Kong) 08 - wspnj
   - 🇭🇰 中国香港 (Hong Kong) 09 - wspnj
+  - 🇭🇰 中国香港 (Hong Kong) 10 - wspnj
+  - 🇭🇰 中国香港 (Hong Kong) 11 - wspnj
+  - 🇭🇰 中国香港 (Hong Kong) 12 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -122,5 +153,8 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 07 - wspnj
   - 🇭🇰 中国香港 (Hong Kong) 08 - wspnj
   - 🇭🇰 中国香港 (Hong Kong) 09 - wspnj
+  - 🇭🇰 中国香港 (Hong Kong) 10 - wspnj
+  - 🇭🇰 中国香港 (Hong Kong) 11 - wspnj
+  - 🇭🇰 中国香港 (Hong Kong) 12 - wspnj
 rules:
 - MATCH,PROXIES
