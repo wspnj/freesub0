@@ -5,18 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - wspnj
-  server: 45.15.186.177
-  port: 23545
+  server: 45.144.234.157
+  port: 14430
   udp: true
   type: vless
-  uuid: fafb42e6-7d81-40aa-bf4d-e849f4136a5b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
-    short-id: 4c9499e6fc251e0c
-  servername: fi-1.udpstream.shop
-  client-fingerprint: firefox
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
 - name: 🇫🇮 芬兰 (Finland) 02 - wspnj
   server: 77.83.247.149
   port: 443
@@ -29,18 +27,43 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 03 - wspnj
-  server: 45.144.234.157
-  port: 14430
+  server: 84.22.150.39
+  port: 7443
   udp: true
   type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
+  tls: true
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vless
+    path: /@Marisa_kristi
     headers:
-      Host: 45.144.234.157
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+- name: 🇫🇮 芬兰 (Finland) 04 - wspnj
+  server: 45.15.186.177
+  port: 23545
+  udp: true
+  type: vless
+  uuid: fafb42e6-7d81-40aa-bf4d-e849f4136a5b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
+    short-id: 4c9499e6fc251e0c
+  servername: fi-1.udpstream.shop
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 05 - wspnj
+  server: 48.102.142.245
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: fi-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +72,8 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - wspnj
   - 🇫🇮 芬兰 (Finland) 02 - wspnj
   - 🇫🇮 芬兰 (Finland) 03 - wspnj
+  - 🇫🇮 芬兰 (Finland) 04 - wspnj
+  - 🇫🇮 芬兰 (Finland) 05 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,5 +82,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - wspnj
   - 🇫🇮 芬兰 (Finland) 02 - wspnj
   - 🇫🇮 芬兰 (Finland) 03 - wspnj
+  - 🇫🇮 芬兰 (Finland) 04 - wspnj
+  - 🇫🇮 芬兰 (Finland) 05 - wspnj
 rules:
 - MATCH,PROXIES
