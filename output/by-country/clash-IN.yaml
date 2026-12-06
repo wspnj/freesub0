@@ -17,7 +17,7 @@ proxies:
   servername: www.apple.com
   client-fingerprint: random
 - name: 🇮🇳 印度 (India) 02 - wspnj
-  server: 178.212.35.198
+  server: in.smrtai.top
   port: 443
   udp: true
   type: vless
@@ -27,7 +27,46 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 03 - wspnj
+  server: wallweb-f078.shipzo.tech
+  port: 443
+  udp: true
+  type: vless
+  uuid: 781d1198-acd2-4aa9-a823-6452b469a330
+  tls: true
+  servername: wallweb-f078.shipzo.tech
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-f078.shipzo.tech
+- name: 🇮🇳 印度 (India) 04 - wspnj
+  server: img2.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: img2.plumstatic.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇮🇳 印度 (India) 05 - wspnj
+  server: 13.140.56.100
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +74,9 @@ proxy-groups:
   - AUTO
   - 🇮🇳 印度 (India) 01 - wspnj
   - 🇮🇳 印度 (India) 02 - wspnj
+  - 🇮🇳 印度 (India) 03 - wspnj
+  - 🇮🇳 印度 (India) 04 - wspnj
+  - 🇮🇳 印度 (India) 05 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +84,8 @@ proxy-groups:
   proxies:
   - 🇮🇳 印度 (India) 01 - wspnj
   - 🇮🇳 印度 (India) 02 - wspnj
+  - 🇮🇳 印度 (India) 03 - wspnj
+  - 🇮🇳 印度 (India) 04 - wspnj
+  - 🇮🇳 印度 (India) 05 - wspnj
 rules:
 - MATCH,PROXIES
