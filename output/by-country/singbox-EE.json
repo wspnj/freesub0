@@ -5,23 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇾 塞浦路斯 (Cyprus) 01 - wspnj",
-      "server": "132.243.242.216",
-      "server_port": 9543,
-      "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 - wspnj",
+      "server": "177.202.118.198",
+      "server_port": 3257,
+      "uuid": "f4068b0c-ce37-4de2-9652-9e6dd86a5d49",
       "tls": {
         "enabled": true,
-        "server_name": "storage.yandexcloud.net",
+        "server_name": "ee1-g4i.wcloud.su",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
@@ -29,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇾 塞浦路斯 (Cyprus) 01 - wspnj"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 - wspnj"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇾 塞浦路斯 (Cyprus) 01 - wspnj"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
