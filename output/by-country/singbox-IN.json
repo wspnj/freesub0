@@ -6,41 +6,7 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 01 - wspnj",
-      "server": "194.61.31.126",
-      "server_port": 2053,
-      "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
-          "short_id": "83877c9bc8b1934e"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 02 - wspnj",
-      "server": "13.140.56.100",
-      "server_port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "13.140.56.100"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 03 - wspnj",
-      "server": "in.smrtai.top",
+      "server": "178.212.35.198",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
@@ -48,7 +14,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -59,41 +25,33 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 04 - wspnj",
-      "server": "img2.plumstatic.com",
-      "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+      "tag": "🇮🇳 印度 (India) 02 - wspnj",
+      "server": "194.61.31.126",
+      "server_port": 2053,
+      "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
       "tls": {
         "enabled": true,
-        "server_name": "img2.plumstatic.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
+          "short_id": "83877c9bc8b1934e"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 05 - wspnj",
-      "server": "40.80.94.58",
-      "server_port": 443,
-      "uuid": "6b08d5f8-26dc-4188-9367-08383530a4a2",
-      "tls": {
-        "enabled": true,
-        "server_name": "wallweb-fae2.shipzo.tech",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
+      "tag": "🇮🇳 印度 (India) 03 - wspnj",
+      "server": "13.140.56.100",
+      "server_port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
       "transport": {
         "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "wallweb-fae2.shipzo.tech"
-        }
+        "path": "/vless"
       }
     },
     {
@@ -103,9 +61,7 @@
         "auto",
         "🇮🇳 印度 (India) 01 - wspnj",
         "🇮🇳 印度 (India) 02 - wspnj",
-        "🇮🇳 印度 (India) 03 - wspnj",
-        "🇮🇳 印度 (India) 04 - wspnj",
-        "🇮🇳 印度 (India) 05 - wspnj"
+        "🇮🇳 印度 (India) 03 - wspnj"
       ]
     },
     {
@@ -114,9 +70,7 @@
       "outbounds": [
         "🇮🇳 印度 (India) 01 - wspnj",
         "🇮🇳 印度 (India) 02 - wspnj",
-        "🇮🇳 印度 (India) 03 - wspnj",
-        "🇮🇳 印度 (India) 04 - wspnj",
-        "🇮🇳 印度 (India) 05 - wspnj"
+        "🇮🇳 印度 (India) 03 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

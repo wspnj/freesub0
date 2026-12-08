@@ -4,15 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - wspnj",
-      "server": "5641sdds.df6h451rh.xin",
+      "type": "hysteria2",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 01 - wspnj",
+      "server": "72.5.43.195",
       "server_port": 443,
-      "password": "0324fbc29561",
+      "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
       "tls": {
         "enabled": true,
-        "server_name": "images.ctfassets.net",
-        "insecure": true
+        "server_name": "buch-3.turbo-tunnel.com",
+        "insecure": false
       }
     },
     {
@@ -20,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - wspnj"
+        "🇷🇴 罗马尼亚 (Romania) 01 - wspnj"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - wspnj"
+        "🇷🇴 罗马尼亚 (Romania) 01 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

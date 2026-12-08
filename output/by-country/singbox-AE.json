@@ -14,18 +14,24 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 02 - wspnj",
-      "server": "89.125.151.127",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "2RXtncRmxOCPnNJvr9E2Ko"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇪 阿联酋 (UAE) 03 - wspnj",
       "server": "151.241.19.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 - wspnj",
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
+      }
     },
     {
       "type": "vless",
@@ -42,33 +48,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 05 - wspnj",
-      "server": "95.174.68.188",
-      "server_port": 14430,
-      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
-      "transport": {
-        "type": "ws",
-        "path": "/vless"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 06 - wspnj",
-      "server": "static.plumstatic.com",
-      "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.plumstatic.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -76,9 +55,7 @@
         "🇦🇪 阿联酋 (UAE) 01 - wspnj",
         "🇦🇪 阿联酋 (UAE) 02 - wspnj",
         "🇦🇪 阿联酋 (UAE) 03 - wspnj",
-        "🇦🇪 阿联酋 (UAE) 04 - wspnj",
-        "🇦🇪 阿联酋 (UAE) 05 - wspnj",
-        "🇦🇪 阿联酋 (UAE) 06 - wspnj"
+        "🇦🇪 阿联酋 (UAE) 04 - wspnj"
       ]
     },
     {
@@ -88,9 +65,7 @@
         "🇦🇪 阿联酋 (UAE) 01 - wspnj",
         "🇦🇪 阿联酋 (UAE) 02 - wspnj",
         "🇦🇪 阿联酋 (UAE) 03 - wspnj",
-        "🇦🇪 阿联酋 (UAE) 04 - wspnj",
-        "🇦🇪 阿联酋 (UAE) 05 - wspnj",
-        "🇦🇪 阿联酋 (UAE) 06 - wspnj"
+        "🇦🇪 阿联酋 (UAE) 04 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
