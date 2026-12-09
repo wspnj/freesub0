@@ -24,27 +24,35 @@
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - wspnj",
-      "server": "3ac64dg.msk5.hopnode.icu",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
       "tls": {
         "enabled": true,
-        "server_name": "3ac64dg.msk5.hopnode.icu",
+        "server_name": "srv-17e124",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - wspnj",
+      "server": "81.177.219.9",
+      "server_port": 443,
+      "uuid": "c7cfb9df-6669-0001-b067-a6cebd156aa9",
+      "tls": {
+        "enabled": true,
+        "server_name": "qospnctxoflmacqsro.fcloudservices.site",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
-          "short_id": "36042356472229fd"
+          "fingerprint": "chrome"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "df15f9ab7ee1"
       }
     },
     {
@@ -53,7 +61,8 @@
       "outbounds": [
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 02 - wspnj"
+        "🇷🇺 俄罗斯 (Russia) 02 - wspnj",
+        "🇷🇺 俄罗斯 (Russia) 03 - wspnj"
       ]
     },
     {
@@ -61,7 +70,8 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 02 - wspnj"
+        "🇷🇺 俄罗斯 (Russia) 02 - wspnj",
+        "🇷🇺 俄罗斯 (Russia) 03 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -12,36 +12,34 @@ proxies:
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 🇰🇷 韩国 (South Korea) 02 - wspnj
+  server: 203.236.144.48
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: NekoClaudeKorean2026!
+- name: 🇰🇷 韩国 (South Korea) 03 - wspnj
   server: 13.124.183.182
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 🇰🇷 韩国 (South Korea) 03 - wspnj
+- name: 🇰🇷 韩国 (South Korea) 04 - wspnj
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 132.226.226.189
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 05 - wspnj
   server: 152.70.237.123
   port: 2053
   udp: true
   type: hysteria2
   password: maintell
-  sni: bing.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 04 - wspnj
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇰🇷 韩国 (South Korea) 05 - wspnj
-  server: 152.67.200.82
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: vk.com
+  sni: bing.comsocks5://152.70.237.238:3128,kr
   skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 06 - wspnj
   server: 151.245.106.49
@@ -54,8 +52,33 @@ proxies:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
-  client-fingerprint: safari
+  client-fingerprint: firefox
 - name: 🇰🇷 韩国 (South Korea) 07 - wspnj
+  server: 152.67.200.82
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 08 - wspnj
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇰🇷 韩国 (South Korea) 09 - wspnj
+  server: 152-69-231-175.liao.kdns.fr
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 10 - wspnj
   server: 129.154.61.196
   port: 800
   udp: true
@@ -75,6 +98,9 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 05 - wspnj
   - 🇰🇷 韩国 (South Korea) 06 - wspnj
   - 🇰🇷 韩国 (South Korea) 07 - wspnj
+  - 🇰🇷 韩国 (South Korea) 08 - wspnj
+  - 🇰🇷 韩国 (South Korea) 09 - wspnj
+  - 🇰🇷 韩国 (South Korea) 10 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -87,5 +113,8 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 05 - wspnj
   - 🇰🇷 韩国 (South Korea) 06 - wspnj
   - 🇰🇷 韩国 (South Korea) 07 - wspnj
+  - 🇰🇷 韩国 (South Korea) 08 - wspnj
+  - 🇰🇷 韩国 (South Korea) 09 - wspnj
+  - 🇰🇷 韩国 (South Korea) 10 - wspnj
 rules:
 - MATCH,PROXIES
