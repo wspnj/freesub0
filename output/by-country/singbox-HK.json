@@ -4,24 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 - wspnj",
-      "server": "8.210.92.38",
+      "server": "202.146.222.54",
       "server_port": 443,
-      "uuid": "4fc9dc3d-0d57-49e7-9bc0-e323165241bf",
-      "flow": "xtls-rprx-vision",
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "www.ebay.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA",
-          "short_id": "d78318845237d9a9"
-        }
+        "server_name": "vpn-hk-004.fastervpn.world",
+        "insecure": true
       }
     },
     {
@@ -46,38 +37,38 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇭🇰 中国香港 (Hong Kong) 03 - wspnj",
-      "server": "202.146.222.89",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "server": "87.242.127.127",
+      "server_port": 15297,
+      "uuid": "5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84",
       "tls": {
         "enabled": true,
-        "server_name": "202.146.222.89",
-        "insecure": true
+        "server_name": "it.amplik.net",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
-      "type": "hysteria2",
+      "type": "trojan",
       "tag": "🇭🇰 中国香港 (Hong Kong) 04 - wspnj",
-      "server": "202.146.222.174",
+      "server": "peaceful-lamprey.otter826.click",
       "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "password": "UX82473651",
       "tls": {
         "enabled": true,
-        "server_name": "https://t.me/wangcai2🇨🇳",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - wspnj",
-      "server": "202.146.222.54",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn-hk-004.fastervpn.world",
+        "server_name": "peaceful-lamprey.otter826.click",
         "insecure": true
       }
     },
@@ -89,8 +80,7 @@
         "🇭🇰 中国香港 (Hong Kong) 01 - wspnj",
         "🇭🇰 中国香港 (Hong Kong) 02 - wspnj",
         "🇭🇰 中国香港 (Hong Kong) 03 - wspnj",
-        "🇭🇰 中国香港 (Hong Kong) 04 - wspnj",
-        "🇭🇰 中国香港 (Hong Kong) 05 - wspnj"
+        "🇭🇰 中国香港 (Hong Kong) 04 - wspnj"
       ]
     },
     {
@@ -100,8 +90,7 @@
         "🇭🇰 中国香港 (Hong Kong) 01 - wspnj",
         "🇭🇰 中国香港 (Hong Kong) 02 - wspnj",
         "🇭🇰 中国香港 (Hong Kong) 03 - wspnj",
-        "🇭🇰 中国香港 (Hong Kong) 04 - wspnj",
-        "🇭🇰 中国香港 (Hong Kong) 05 - wspnj"
+        "🇭🇰 中国香港 (Hong Kong) 04 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
