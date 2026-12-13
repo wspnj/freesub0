@@ -5,22 +5,24 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇧🇾 白俄罗斯 (Belarus) 01 - wspnj",
-      "server": "144.31.131.14",
+      "tag": "🇺🇸 美国 (United States) 01 (家宽) - wspnj",
+      "server": "104.16.79.73",
       "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
-      "flow": "xtls-rprx-vision",
+      "uuid": "92bc3b48-60a2-4a2a-8146-9fc471cfe1f5",
       "tls": {
         "enabled": true,
-        "server_name": "by2.nfnpx.online",
+        "server_name": "jkafhkak.jy.edus.lovie.me",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8",
-          "short_id": "9169314a19131b2f"
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pg/lzy1258-5675ea7a3f631ef6",
+        "headers": {
+          "Host": "jkafhkak.jy.edus.lovie.me"
         }
       }
     },
@@ -29,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇾 白俄罗斯 (Belarus) 01 - wspnj"
+        "🇺🇸 美国 (United States) 01 (家宽) - wspnj"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇾 白俄罗斯 (Belarus) 01 - wspnj"
+        "🇺🇸 美国 (United States) 01 (家宽) - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
