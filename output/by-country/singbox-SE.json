@@ -36,7 +36,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -48,21 +48,21 @@
     {
       "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 04 - wspnj",
-      "server": "62.93.166.168",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "server": "109.66.98.59",
+      "server_port": 443,
+      "uuid": "6f5d3854-6509-4f10-8518-5df553058f2c",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "e9cc2et.se-p1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc",
+          "short_id": "174f04d72624a174"
         }
       }
     },
@@ -89,6 +89,19 @@
     {
       "type": "vmess",
       "tag": "🇸🇪 瑞典 (Sweden) 06 - wspnj",
+      "server": "151.247.88.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 07 - wspnj",
       "server": "62.93.166.184",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -101,7 +114,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 07 - wspnj",
+      "tag": "🇸🇪 瑞典 (Sweden) 08 - wspnj",
       "server": "138.199.55.246",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -111,12 +124,32 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 09 - wspnj",
+      "server": "196.196.148.227",
+      "server_port": 443,
+      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+      "tls": {
+        "enabled": true,
+        "server_name": "6d0d3ct.se5.h1clayd.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+          "short_id": "5d790b096b251cd7"
         }
       }
     },
@@ -131,7 +164,9 @@
         "🇸🇪 瑞典 (Sweden) 04 - wspnj",
         "🇸🇪 瑞典 (Sweden) 05 - wspnj",
         "🇸🇪 瑞典 (Sweden) 06 - wspnj",
-        "🇸🇪 瑞典 (Sweden) 07 - wspnj"
+        "🇸🇪 瑞典 (Sweden) 07 - wspnj",
+        "🇸🇪 瑞典 (Sweden) 08 - wspnj",
+        "🇸🇪 瑞典 (Sweden) 09 - wspnj"
       ]
     },
     {
@@ -144,7 +179,9 @@
         "🇸🇪 瑞典 (Sweden) 04 - wspnj",
         "🇸🇪 瑞典 (Sweden) 05 - wspnj",
         "🇸🇪 瑞典 (Sweden) 06 - wspnj",
-        "🇸🇪 瑞典 (Sweden) 07 - wspnj"
+        "🇸🇪 瑞典 (Sweden) 07 - wspnj",
+        "🇸🇪 瑞典 (Sweden) 08 - wspnj",
+        "🇸🇪 瑞典 (Sweden) 09 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
