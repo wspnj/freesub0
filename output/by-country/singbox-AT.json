@@ -35,6 +35,19 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 04 - wspnj",
+      "server": "95.177.87.56",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 05 - wspnj",
       "server": "95.177.87.46",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -53,7 +66,8 @@
         "🇦🇹 奥地利 (Austria) 01 - wspnj",
         "🇦🇹 奥地利 (Austria) 02 - wspnj",
         "🇦🇹 奥地利 (Austria) 03 - wspnj",
-        "🇦🇹 奥地利 (Austria) 04 - wspnj"
+        "🇦🇹 奥地利 (Austria) 04 - wspnj",
+        "🇦🇹 奥地利 (Austria) 05 - wspnj"
       ]
     },
     {
@@ -63,7 +77,8 @@
         "🇦🇹 奥地利 (Austria) 01 - wspnj",
         "🇦🇹 奥地利 (Austria) 02 - wspnj",
         "🇦🇹 奥地利 (Austria) 03 - wspnj",
-        "🇦🇹 奥地利 (Austria) 04 - wspnj"
+        "🇦🇹 奥地利 (Austria) 04 - wspnj",
+        "🇦🇹 奥地利 (Austria) 05 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
