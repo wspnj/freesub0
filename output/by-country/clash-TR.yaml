@@ -27,13 +27,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇷 土耳其 (Turkey) 03 - wspnj
-  server: 185.93.68.214
-  port: 2053
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-128-gcm
-  password: E5W+0sixBIscvIY9np/bpw==:cCJCY4W6+uKrFAY9ov92Ww==
-- name: 🇹🇷 土耳其 (Turkey) 04 - wspnj
   server: 188.132.174.106
   port: 443
   udp: true
@@ -54,7 +47,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - wspnj
   - 🇹🇷 土耳其 (Turkey) 02 - wspnj
   - 🇹🇷 土耳其 (Turkey) 03 - wspnj
-  - 🇹🇷 土耳其 (Turkey) 04 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -63,6 +55,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - wspnj
   - 🇹🇷 土耳其 (Turkey) 02 - wspnj
   - 🇹🇷 土耳其 (Turkey) 03 - wspnj
-  - 🇹🇷 土耳其 (Turkey) 04 - wspnj
 rules:
 - MATCH,PROXIES

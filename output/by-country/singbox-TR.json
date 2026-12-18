@@ -30,16 +30,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - wspnj",
-      "server": "185.93.68.214",
-      "server_port": 2053,
-      "method": "2022-blake3-aes-128-gcm",
-      "password": "E5W+0sixBIscvIY9np/bpw==:cCJCY4W6+uKrFAY9ov92Ww=="
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 - wspnj",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - wspnj",
       "server": "188.132.174.106",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -65,8 +57,7 @@
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - wspnj",
         "🇹🇷 土耳其 (Turkey) 02 - wspnj",
-        "🇹🇷 土耳其 (Turkey) 03 - wspnj",
-        "🇹🇷 土耳其 (Turkey) 04 - wspnj"
+        "🇹🇷 土耳其 (Turkey) 03 - wspnj"
       ]
     },
     {
@@ -75,8 +66,7 @@
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - wspnj",
         "🇹🇷 土耳其 (Turkey) 02 - wspnj",
-        "🇹🇷 土耳其 (Turkey) 03 - wspnj",
-        "🇹🇷 土耳其 (Turkey) 04 - wspnj"
+        "🇹🇷 土耳其 (Turkey) 03 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
