@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - wspnj
+  server: 5.253.176.70
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - wspnj
   server: 158.173.197.16
   port: 52014
   udp: true
@@ -16,8 +23,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - wspnj
+  client-fingerprint: ''
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - wspnj
   server: 158.173.197.7
   port: 52014
   udp: true
@@ -30,7 +37,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - wspnj
+- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - wspnj
   server: 158.173.197.6
   port: 11371
   udp: true
@@ -49,6 +56,7 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - wspnj
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - wspnj
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - wspnj
+  - 🇪🇪 爱沙尼亚 (Estonia) 04 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,5 +65,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - wspnj
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - wspnj
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - wspnj
+  - 🇪🇪 爱沙尼亚 (Estonia) 04 - wspnj
 rules:
 - MATCH,PROXIES

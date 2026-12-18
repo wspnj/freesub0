@@ -12,13 +12,43 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - wspnj
-  server: hk.juzivpn.icu
-  port: 2096
+  server: 43.154.98.199
+  port: 18888
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: eb6cd4bc-8636-4326-bb56-00bbc1320de5
+  password: 4b6bc6ca5a8dc860
 - name: 🇭🇰 中国香港 (Hong Kong) 03 - wspnj
+  server: 151.247.44.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - wspnj
+  server: 87.83.171.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - wspnj
+  server: 185.14.47.138
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - wspnj
   server: 210.0.244.253
   port: 443
   udp: true
@@ -29,36 +59,7 @@ proxies:
     public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
     short-id: ca82ffe0b09674f2
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - wspnj
-  server: 151.247.44.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - wspnj
-  server: 202.146.222.29
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.29
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - wspnj
-  server: 202.146.222.89
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%253a%252f%252ft.me%252fclashv8%255cu0001f1e8%255cu0001f1f3
-  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 07 - wspnj
   server: 151.247.44.15
   port: 11371
@@ -71,7 +72,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 08 - wspnj
-  server: 151.247.44.16
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fclashv8
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - wspnj
+  server: 151.247.44.7
   port: 52014
   udp: true
   type: vless
@@ -83,59 +92,15 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - wspnj
-  server: 151.247.44.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 10 - wspnj
-  server: 151.247.44.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 11 - wspnj
-  server: peaceful-lamprey.otter826.click
+  server: 202.146.222.29
   port: 443
   udp: true
-  type: trojan
-  password: UX82473651
-  sni: peaceful-lamprey.otter826.click
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525e2%252581%2525bf%2525c3%25259f%2525c2%2525ab%2525e2%252581%2525bf%2525c3%25259f
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 12 - wspnj
-  server: 87.83.171.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 13 - wspnj
-  server: 151.247.44.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 14 - wspnj
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - wspnj
   server: 156.226.168.118
   port: 56045
   udp: true
@@ -144,7 +109,6 @@ proxies:
   tls: true
   servername: 156.226.168.118
   skip-cert-verify: false
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -161,9 +125,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 09 - wspnj
   - 🇭🇰 中国香港 (Hong Kong) 10 - wspnj
   - 🇭🇰 中国香港 (Hong Kong) 11 - wspnj
-  - 🇭🇰 中国香港 (Hong Kong) 12 - wspnj
-  - 🇭🇰 中国香港 (Hong Kong) 13 - wspnj
-  - 🇭🇰 中国香港 (Hong Kong) 14 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -180,8 +141,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 09 - wspnj
   - 🇭🇰 中国香港 (Hong Kong) 10 - wspnj
   - 🇭🇰 中国香港 (Hong Kong) 11 - wspnj
-  - 🇭🇰 中国香港 (Hong Kong) 12 - wspnj
-  - 🇭🇰 中国香港 (Hong Kong) 13 - wspnj
-  - 🇭🇰 中国香港 (Hong Kong) 14 - wspnj
 rules:
 - MATCH,PROXIES
