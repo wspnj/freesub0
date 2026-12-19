@@ -30,8 +30,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - wspnj
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -46,7 +46,7 @@ proxies:
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 127.0.0.1
+  sni: vk.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
