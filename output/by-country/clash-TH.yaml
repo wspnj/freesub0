@@ -38,12 +38,12 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
   network: ws
   ws-opts:
-    path: /put
+    path: /yay
     headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
+      Host: d37bawnvqx75hf.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select

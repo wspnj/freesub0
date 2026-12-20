@@ -22,8 +22,34 @@
     {
       "type": "vmess",
       "tag": "🇿🇦 南非 (South Africa) 03 - wspnj",
+      "server": "217.217.207.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇿🇦 南非 (South Africa) 04 - wspnj",
       "server": "217.217.207.8",
       "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇿🇦 南非 (South Africa) 05 - wspnj",
+      "server": "217.217.207.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -39,7 +65,9 @@
         "auto",
         "🇿🇦 南非 (South Africa) 01 - wspnj",
         "🇿🇦 南非 (South Africa) 02 - wspnj",
-        "🇿🇦 南非 (South Africa) 03 - wspnj"
+        "🇿🇦 南非 (South Africa) 03 - wspnj",
+        "🇿🇦 南非 (South Africa) 04 - wspnj",
+        "🇿🇦 南非 (South Africa) 05 - wspnj"
       ]
     },
     {
@@ -48,7 +76,9 @@
       "outbounds": [
         "🇿🇦 南非 (South Africa) 01 - wspnj",
         "🇿🇦 南非 (South Africa) 02 - wspnj",
-        "🇿🇦 南非 (South Africa) 03 - wspnj"
+        "🇿🇦 南非 (South Africa) 03 - wspnj",
+        "🇿🇦 南非 (South Africa) 04 - wspnj",
+        "🇿🇦 南非 (South Africa) 05 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
