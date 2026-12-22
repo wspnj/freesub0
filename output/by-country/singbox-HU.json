@@ -25,48 +25,18 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇭🇺 匈牙利 (Hungary) 02 - wspnj",
-      "server": "87.229.35.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇭🇺 匈牙利 (Hungary) 03 - wspnj",
-      "server": "212.11.29.35",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇺 匈牙利 (Hungary) 01 - wspnj",
-        "🇭🇺 匈牙利 (Hungary) 02 - wspnj",
-        "🇭🇺 匈牙利 (Hungary) 03 - wspnj"
+        "🇭🇺 匈牙利 (Hungary) 01 - wspnj"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇺 匈牙利 (Hungary) 01 - wspnj",
-        "🇭🇺 匈牙利 (Hungary) 02 - wspnj",
-        "🇭🇺 匈牙利 (Hungary) 03 - wspnj"
+        "🇭🇺 匈牙利 (Hungary) 01 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
