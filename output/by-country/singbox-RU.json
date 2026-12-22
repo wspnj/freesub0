@@ -12,8 +12,50 @@
       "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
     },
     {
-      "type": "trojan",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - wspnj",
+      "server": "84.75.64.108",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "bcd707t.es21.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY",
+          "short_id": "44c5c40fa91e2b97"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - wspnj",
+      "server": "45.8.147.155",
+      "server_port": 443,
+      "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.asus.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
+          "short_id": "66b0cc1f14a27ff9"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - wspnj",
       "server": "152.175.12.244",
       "server_port": 55619,
       "password": "ec372a36-5e22-4901-84dc-a1b1f68bcb20",
@@ -29,7 +71,9 @@
       "outbounds": [
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 02 - wspnj"
+        "🇷🇺 俄罗斯 (Russia) 02 - wspnj",
+        "🇷🇺 俄罗斯 (Russia) 03 - wspnj",
+        "🇷🇺 俄罗斯 (Russia) 04 - wspnj"
       ]
     },
     {
@@ -37,7 +81,9 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - wspnj",
-        "🇷🇺 俄罗斯 (Russia) 02 - wspnj"
+        "🇷🇺 俄罗斯 (Russia) 02 - wspnj",
+        "🇷🇺 俄罗斯 (Russia) 03 - wspnj",
+        "🇷🇺 俄罗斯 (Russia) 04 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
