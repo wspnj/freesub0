@@ -4,21 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 01 - wspnj",
-      "server": "45.145.56.45",
-      "server_port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "type": "vmess",
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 01 - wspnj",
+      "server": "78.105.114.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "45.145.56.78",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "grpc"
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -26,14 +21,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇨 塞舌尔 (Seychelles) 01 - wspnj"
+        "🇨🇴 哥伦比亚 (Colombia) 01 - wspnj"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 塞舌尔 (Seychelles) 01 - wspnj"
+        "🇨🇴 哥伦比亚 (Colombia) 01 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
