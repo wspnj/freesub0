@@ -41,23 +41,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 04 - wspnj",
-      "server": "144.31.171.12",
-      "server_port": 443,
-      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": false
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
       "type": "trojan",
-      "tag": "🇵🇱 波兰 (Poland) 05 - wspnj",
+      "tag": "🇵🇱 波兰 (Poland) 04 - wspnj",
       "server": "152.175.12.244",
       "server_port": 55619,
       "password": "9a08e96f-d240-4464-aa11-9303fe9af3bf",
@@ -75,8 +60,7 @@
         "🇵🇱 波兰 (Poland) 01 - wspnj",
         "🇵🇱 波兰 (Poland) 02 - wspnj",
         "🇵🇱 波兰 (Poland) 03 - wspnj",
-        "🇵🇱 波兰 (Poland) 04 - wspnj",
-        "🇵🇱 波兰 (Poland) 05 - wspnj"
+        "🇵🇱 波兰 (Poland) 04 - wspnj"
       ]
     },
     {
@@ -86,8 +70,7 @@
         "🇵🇱 波兰 (Poland) 01 - wspnj",
         "🇵🇱 波兰 (Poland) 02 - wspnj",
         "🇵🇱 波兰 (Poland) 03 - wspnj",
-        "🇵🇱 波兰 (Poland) 04 - wspnj",
-        "🇵🇱 波兰 (Poland) 05 - wspnj"
+        "🇵🇱 波兰 (Poland) 04 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

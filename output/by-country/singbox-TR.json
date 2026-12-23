@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - wspnj",
-      "server": "168.222.66.9",
+      "server": "168.222.66.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - wspnj",
-      "server": "168.222.66.18",
+      "server": "168.222.66.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -67,23 +67,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 06 - wspnj",
-      "server": "153.52.92.229",
-      "server_port": 11652,
-      "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "SwagMeli",
-        "headers": {
-          "Host": "SwagMeli"
-        }
-      }
-    },
-    {
       "type": "trojan",
-      "tag": "🇹🇷 土耳其 (Turkey) 07 - wspnj",
+      "tag": "🇹🇷 土耳其 (Turkey) 06 - wspnj",
       "server": "152.175.12.244",
       "server_port": 55619,
       "password": "2c9c8720-b76c-4249-a4dc-612732d6a469",
@@ -103,8 +88,7 @@
         "🇹🇷 土耳其 (Turkey) 03 - wspnj",
         "🇹🇷 土耳其 (Turkey) 04 - wspnj",
         "🇹🇷 土耳其 (Turkey) 05 - wspnj",
-        "🇹🇷 土耳其 (Turkey) 06 - wspnj",
-        "🇹🇷 土耳其 (Turkey) 07 - wspnj"
+        "🇹🇷 土耳其 (Turkey) 06 - wspnj"
       ]
     },
     {
@@ -116,8 +100,7 @@
         "🇹🇷 土耳其 (Turkey) 03 - wspnj",
         "🇹🇷 土耳其 (Turkey) 04 - wspnj",
         "🇹🇷 土耳其 (Turkey) 05 - wspnj",
-        "🇹🇷 土耳其 (Turkey) 06 - wspnj",
-        "🇹🇷 土耳其 (Turkey) 07 - wspnj"
+        "🇹🇷 土耳其 (Turkey) 06 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
