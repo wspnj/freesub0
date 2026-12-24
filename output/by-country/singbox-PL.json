@@ -43,8 +43,8 @@
     {
       "type": "vmess",
       "tag": "🇵🇱 波兰 (Poland) 04 - wspnj",
-      "server": "178.95.224.8",
-      "server_port": 1270,
+      "server": "178.95.224.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -56,8 +56,8 @@
     {
       "type": "vmess",
       "tag": "🇵🇱 波兰 (Poland) 05 - wspnj",
-      "server": "178.95.224.15",
-      "server_port": 11371,
+      "server": "178.95.224.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -80,29 +80,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 07 - wspnj",
-      "server": "daa92e0e9a3f276b529e6a07.excloud.fun",
-      "server_port": 25012,
-      "uuid": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
-      "tls": {
-        "enabled": true,
-        "server_name": "daa92e0e9a3f276b529e6a07.excloud.fun",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -112,8 +89,7 @@
         "🇵🇱 波兰 (Poland) 03 - wspnj",
         "🇵🇱 波兰 (Poland) 04 - wspnj",
         "🇵🇱 波兰 (Poland) 05 - wspnj",
-        "🇵🇱 波兰 (Poland) 06 - wspnj",
-        "🇵🇱 波兰 (Poland) 07 - wspnj"
+        "🇵🇱 波兰 (Poland) 06 - wspnj"
       ]
     },
     {
@@ -125,8 +101,7 @@
         "🇵🇱 波兰 (Poland) 03 - wspnj",
         "🇵🇱 波兰 (Poland) 04 - wspnj",
         "🇵🇱 波兰 (Poland) 05 - wspnj",
-        "🇵🇱 波兰 (Poland) 06 - wspnj",
-        "🇵🇱 波兰 (Poland) 07 - wspnj"
+        "🇵🇱 波兰 (Poland) 06 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

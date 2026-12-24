@@ -31,8 +31,8 @@ proxies:
   servername: gmb2.khinikadze.com
   client-fingerprint: qq
 - name: 🇵🇱 波兰 (Poland) 04 - wspnj
-  server: 178.95.224.8
-  port: 1270
+  server: 178.95.224.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -42,8 +42,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇱 波兰 (Poland) 05 - wspnj
-  server: 178.95.224.15
-  port: 11371
+  server: 178.95.224.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -63,19 +63,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 07 - wspnj
-  server: daa92e0e9a3f276b529e6a07.excloud.fun
-  port: 25012
-  udp: true
-  type: vless
-  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-  tls: true
-  servername: daa92e0e9a3f276b529e6a07.excloud.fun
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select
@@ -87,7 +74,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 04 - wspnj
   - 🇵🇱 波兰 (Poland) 05 - wspnj
   - 🇵🇱 波兰 (Poland) 06 - wspnj
-  - 🇵🇱 波兰 (Poland) 07 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -99,6 +85,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 04 - wspnj
   - 🇵🇱 波兰 (Poland) 05 - wspnj
   - 🇵🇱 波兰 (Poland) 06 - wspnj
-  - 🇵🇱 波兰 (Poland) 07 - wspnj
 rules:
 - MATCH,PROXIES

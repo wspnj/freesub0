@@ -38,29 +38,13 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 - wspnj",
-      "server": "153.52.92.229",
-      "server_port": 11652,
-      "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "SwagMeli",
-        "headers": {
-          "Host": "SwagMeli"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - wspnj",
         "🇹🇷 土耳其 (Turkey) 02 - wspnj",
-        "🇹🇷 土耳其 (Turkey) 03 - wspnj",
-        "🇹🇷 土耳其 (Turkey) 04 - wspnj"
+        "🇹🇷 土耳其 (Turkey) 03 - wspnj"
       ]
     },
     {
@@ -69,8 +53,7 @@
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - wspnj",
         "🇹🇷 土耳其 (Turkey) 02 - wspnj",
-        "🇹🇷 土耳其 (Turkey) 03 - wspnj",
-        "🇹🇷 土耳其 (Turkey) 04 - wspnj"
+        "🇹🇷 土耳其 (Turkey) 03 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
