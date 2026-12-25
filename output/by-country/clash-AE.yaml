@@ -16,20 +16,8 @@ proxies:
     public-key: 5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8
     short-id: 7f3a9c1e5b8d2460
   servername: de1.seliora.ru
-  client-fingerprint: ''
+  client-fingerprint: chrome
 - name: 🇦🇪 阿联酋 (UAE) 02 - wspnj
-  server: 31.58.191.140
-  port: 8443
-  udp: true
-  type: vless
-  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
-  tls: true
-  reality-opts:
-    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
-    short-id: 75add29ad308a69f
-  servername: aws.amazon.com
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 03 - wspnj
   server: 84.235.244.108
   port: 22573
   udp: true
@@ -47,7 +35,6 @@ proxy-groups:
   - AUTO
   - 🇦🇪 阿联酋 (UAE) 01 - wspnj
   - 🇦🇪 阿联酋 (UAE) 02 - wspnj
-  - 🇦🇪 阿联酋 (UAE) 03 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,6 +42,5 @@ proxy-groups:
   proxies:
   - 🇦🇪 阿联酋 (UAE) 01 - wspnj
   - 🇦🇪 阿联酋 (UAE) 02 - wspnj
-  - 🇦🇪 阿联酋 (UAE) 03 - wspnj
 rules:
 - MATCH,PROXIES
