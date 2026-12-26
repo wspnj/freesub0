@@ -5,13 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇭 菲律宾 (Philippines) 01 - wspnj
-  server: 217.119.143.20
+  server: 217.119.143.11
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇭 菲律宾 (Philippines) 02 - wspnj
+  server: 217.119.143.20
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇭 菲律宾 (Philippines) 03 - wspnj
   server: 217.119.143.18
   port: 52014
   udp: true
@@ -24,7 +31,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇵🇭 菲律宾 (Philippines) 03 - wspnj
+- name: 🇵🇭 菲律宾 (Philippines) 04 - wspnj
   server: 217.119.143.10
   port: 1270
   udp: true
@@ -35,7 +42,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇭 菲律宾 (Philippines) 04 - wspnj
+- name: 🇵🇭 菲律宾 (Philippines) 05 - wspnj
   server: 217.119.143.8
   port: 11371
   udp: true
@@ -55,6 +62,7 @@ proxy-groups:
   - 🇵🇭 菲律宾 (Philippines) 02 - wspnj
   - 🇵🇭 菲律宾 (Philippines) 03 - wspnj
   - 🇵🇭 菲律宾 (Philippines) 04 - wspnj
+  - 🇵🇭 菲律宾 (Philippines) 05 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +72,6 @@ proxy-groups:
   - 🇵🇭 菲律宾 (Philippines) 02 - wspnj
   - 🇵🇭 菲律宾 (Philippines) 03 - wspnj
   - 🇵🇭 菲律宾 (Philippines) 04 - wspnj
+  - 🇵🇭 菲律宾 (Philippines) 05 - wspnj
 rules:
 - MATCH,PROXIES
