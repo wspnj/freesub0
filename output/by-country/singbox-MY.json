@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 01 - wspnj",
-      "server": "152.233.3.33",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 02 - wspnj",
       "server": "151.244.14.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,24 +13,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 03 - wspnj",
-      "server": "151.244.14.9",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 02 - wspnj",
+      "server": "152.233.3.33",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 04 - wspnj",
-      "server": "152.233.3.33",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
     },
     {
       "type": "selector",
@@ -46,9 +25,7 @@
       "outbounds": [
         "auto",
         "🇲🇾 马来西亚 (Malaysia) 01 - wspnj",
-        "🇲🇾 马来西亚 (Malaysia) 02 - wspnj",
-        "🇲🇾 马来西亚 (Malaysia) 03 - wspnj",
-        "🇲🇾 马来西亚 (Malaysia) 04 - wspnj"
+        "🇲🇾 马来西亚 (Malaysia) 02 - wspnj"
       ]
     },
     {
@@ -56,9 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇲🇾 马来西亚 (Malaysia) 01 - wspnj",
-        "🇲🇾 马来西亚 (Malaysia) 02 - wspnj",
-        "🇲🇾 马来西亚 (Malaysia) 03 - wspnj",
-        "🇲🇾 马来西亚 (Malaysia) 04 - wspnj"
+        "🇲🇾 马来西亚 (Malaysia) 02 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

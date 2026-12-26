@@ -23,8 +23,19 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇮🇳 印度 (India) 03 - wspnj
+  server: 155.117.141.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 04 - wspnj
   server: 155.117.141.16
   port: 52014
   udp: true
@@ -36,20 +47,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 04 - wspnj
-  server: 155.117.141.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 05 - wspnj
-  server: 155.117.141.17
+  server: 155.117.141.8
   port: 1270
   udp: true
   type: vmess
@@ -71,7 +71,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇳 印度 (India) 07 - wspnj
-  server: 155.117.141.8
+  server: 155.117.141.17
   port: 1270
   udp: true
   type: vmess
@@ -81,18 +81,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 08 - wspnj
-  server: 178.212.35.198
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  tls: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,7 +93,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 05 - wspnj
   - 🇮🇳 印度 (India) 06 - wspnj
   - 🇮🇳 印度 (India) 07 - wspnj
-  - 🇮🇳 印度 (India) 08 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -118,6 +105,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 05 - wspnj
   - 🇮🇳 印度 (India) 06 - wspnj
   - 🇮🇳 印度 (India) 07 - wspnj
-  - 🇮🇳 印度 (India) 08 - wspnj
 rules:
 - MATCH,PROXIES
