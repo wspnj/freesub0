@@ -22,7 +22,7 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 03 - wspnj",
-      "server": "136.176.200.15",
+      "server": "136.176.200.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -35,8 +35,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 04 - wspnj",
-      "server": "136.176.200.17",
-      "server_port": 1270,
+      "server": "136.176.200.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -59,31 +59,10 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - wspnj",
-      "server": "136.176.200.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 07 - wspnj",
-      "server": "136.176.200.6",
-      "server_port": 11371,
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - wspnj",
+      "server": "136.176.200.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -94,25 +73,13 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 08 - wspnj",
-      "server": "160.187.100.109",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07 - wspnj",
+      "server": "vpn-tw-002.fastervpn.world",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "160.187.100.109",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 09 - wspnj",
-      "server": "103.115.109.49",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https://t.me/oneclickvpnkeys",
+        "server_name": "vpn-tw-002.fastervpn.world\\u0026insecure=1\\u0026allowinsecure=1",
         "insecure": true
       }
     },
@@ -127,9 +94,7 @@
         "🇹🇼 中国台湾 (Taiwan) 04 - wspnj",
         "🇹🇼 中国台湾 (Taiwan) 05 - wspnj",
         "🇹🇼 中国台湾 (Taiwan) 06 - wspnj",
-        "🇹🇼 中国台湾 (Taiwan) 07 - wspnj",
-        "🇹🇼 中国台湾 (Taiwan) 08 - wspnj",
-        "🇹🇼 中国台湾 (Taiwan) 09 - wspnj"
+        "🇹🇼 中国台湾 (Taiwan) 07 - wspnj"
       ]
     },
     {
@@ -142,9 +107,7 @@
         "🇹🇼 中国台湾 (Taiwan) 04 - wspnj",
         "🇹🇼 中国台湾 (Taiwan) 05 - wspnj",
         "🇹🇼 中国台湾 (Taiwan) 06 - wspnj",
-        "🇹🇼 中国台湾 (Taiwan) 07 - wspnj",
-        "🇹🇼 中国台湾 (Taiwan) 08 - wspnj",
-        "🇹🇼 中国台湾 (Taiwan) 09 - wspnj"
+        "🇹🇼 中国台湾 (Taiwan) 07 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
