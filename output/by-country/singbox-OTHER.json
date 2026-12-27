@@ -4,17 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 01 (家宽) - wspnj",
-      "server": "126.25.69.241",
-      "server_port": 2082,
-      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🌐 其他地区 (Other) 01 - wspnj",
+      "server": "104.25.244.43",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false
+      },
       "transport": {
         "type": "ws",
-        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
+        "path": "/",
         "headers": {
-          "Host": "www.bing.com"
+          "Host": "xx.jimobenpao.com"
         }
       }
     },
@@ -23,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - wspnj"
+        "🌐 其他地区 (Other) 01 - wspnj"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - wspnj"
+        "🌐 其他地区 (Other) 01 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
