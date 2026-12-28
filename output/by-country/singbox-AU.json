@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇺 澳大利亚 (Australia) 01 - wspnj",
-      "server": "158.173.18.9",
+      "server": "158.173.18.209",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇺 澳大利亚 (Australia) 02 - wspnj",
-      "server": "158.173.18.209",
+      "server": "158.173.18.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -33,19 +33,16 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vmess",
       "tag": "🇦🇺 澳大利亚 (Australia) 04 - wspnj",
-      "server": "159.13.55.48",
-      "server_port": 20000,
-      "password": "b42d90fa667942aebc734d60",
+      "server": "158.173.18.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "hy2-au2.whuiy.xyz",
+        "server_name": "xmfhlpy.com",
         "insecure": false
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "b42d90fa667942aebc734d60"
       }
     },
     {
@@ -60,32 +57,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇦🇺 澳大利亚 (Australia) 06 - wspnj",
-      "server": "172.67.161.104",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -94,8 +65,7 @@
         "🇦🇺 澳大利亚 (Australia) 02 - wspnj",
         "🇦🇺 澳大利亚 (Australia) 03 - wspnj",
         "🇦🇺 澳大利亚 (Australia) 04 - wspnj",
-        "🇦🇺 澳大利亚 (Australia) 05 - wspnj",
-        "🇦🇺 澳大利亚 (Australia) 06 - wspnj"
+        "🇦🇺 澳大利亚 (Australia) 05 - wspnj"
       ]
     },
     {
@@ -106,8 +76,7 @@
         "🇦🇺 澳大利亚 (Australia) 02 - wspnj",
         "🇦🇺 澳大利亚 (Australia) 03 - wspnj",
         "🇦🇺 澳大利亚 (Australia) 04 - wspnj",
-        "🇦🇺 澳大利亚 (Australia) 05 - wspnj",
-        "🇦🇺 澳大利亚 (Australia) 06 - wspnj"
+        "🇦🇺 澳大利亚 (Australia) 05 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
