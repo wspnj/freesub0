@@ -25,6 +25,17 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 03 - wspnj
+  server: 107.149.35.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 04 - wspnj
   server: 65.109.219.49
   port: 443
   udp: true
@@ -37,17 +48,6 @@ proxies:
     short-id: e0a9a29791b649a4
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 - wspnj
-  server: 107.149.35.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select

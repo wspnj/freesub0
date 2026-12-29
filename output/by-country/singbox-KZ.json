@@ -46,31 +46,13 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - wspnj",
-      "server": "89.44.193.52",
-      "server_port": 443,
-      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "zhongya.glnyhlgc.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/7788/secret"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - wspnj",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - wspnj",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - wspnj",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - wspnj"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - wspnj"
       ]
     },
     {
@@ -79,8 +61,7 @@
       "outbounds": [
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - wspnj",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - wspnj",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - wspnj",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - wspnj"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
