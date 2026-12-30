@@ -64,8 +64,8 @@
     {
       "type": "vmess",
       "tag": "🇺🇦 乌克兰 (Ukraine) 05 - wspnj",
-      "server": "178.93.231.8",
-      "server_port": 1270,
+      "server": "178.93.231.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -77,8 +77,8 @@
     {
       "type": "vmess",
       "tag": "🇺🇦 乌克兰 (Ukraine) 06 - wspnj",
-      "server": "178.93.231.6",
-      "server_port": 11371,
+      "server": "178.93.231.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
