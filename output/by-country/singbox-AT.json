@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 01 - wspnj",
-      "server": "154.47.19.33",
+      "server": "154.47.19.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 02 - wspnj",
-      "server": "154.47.19.43",
+      "server": "154.47.19.33",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,95 +22,14 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 03 - wspnj",
-      "server": "95.177.87.58",
+      "server": "82.110.60.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 04 - wspnj",
-      "server": "154.47.19.38",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 05 - wspnj",
-      "server": "154.47.19.45",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 06 - wspnj",
-      "server": "95.177.87.56",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 07 - wspnj",
-      "server": "31.77.117.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 08 - wspnj",
-      "server": "82.110.60.44",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 09 - wspnj",
-      "server": "95.177.87.46",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 10 - wspnj",
-      "server": "154.47.19.226",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 11 - wspnj",
       "server": "82.110.60.105",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -123,7 +42,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 12 - wspnj",
+      "tag": "🇦🇹 奥地利 (Austria) 05 - wspnj",
       "server": "95.177.87.58",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -136,7 +55,20 @@
     },
     {
       "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 13 - wspnj",
+      "tag": "🇦🇹 奥地利 (Austria) 06 - wspnj",
+      "server": "82.110.60.33",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 07 - wspnj",
       "server": "82.110.60.89",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -149,8 +81,21 @@
     },
     {
       "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 14 - wspnj",
-      "server": "82.110.60.6",
+      "tag": "🇦🇹 奥地利 (Austria) 08 - wspnj",
+      "server": "95.177.87.46",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 09 - wspnj",
+      "server": "154.47.19.226",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -162,7 +107,20 @@
     },
     {
       "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 15 - wspnj",
+      "tag": "🇦🇹 奥地利 (Austria) 10 - wspnj",
+      "server": "31.77.117.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 11 - wspnj",
       "server": "82.110.60.26",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -172,6 +130,27 @@
         "server_name": "xmfhlpy.com",
         "insecure": false
       }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 12 - wspnj",
+      "server": "82.110.60.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇦🇹 奥地利 (Austria) 13 - wspnj",
+      "server": "154.47.19.43",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
@@ -190,9 +169,7 @@
         "🇦🇹 奥地利 (Austria) 10 - wspnj",
         "🇦🇹 奥地利 (Austria) 11 - wspnj",
         "🇦🇹 奥地利 (Austria) 12 - wspnj",
-        "🇦🇹 奥地利 (Austria) 13 - wspnj",
-        "🇦🇹 奥地利 (Austria) 14 - wspnj",
-        "🇦🇹 奥地利 (Austria) 15 - wspnj"
+        "🇦🇹 奥地利 (Austria) 13 - wspnj"
       ]
     },
     {
@@ -211,9 +188,7 @@
         "🇦🇹 奥地利 (Austria) 10 - wspnj",
         "🇦🇹 奥地利 (Austria) 11 - wspnj",
         "🇦🇹 奥地利 (Austria) 12 - wspnj",
-        "🇦🇹 奥地利 (Austria) 13 - wspnj",
-        "🇦🇹 奥地利 (Austria) 14 - wspnj",
-        "🇦🇹 奥地利 (Austria) 15 - wspnj"
+        "🇦🇹 奥地利 (Austria) 13 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
