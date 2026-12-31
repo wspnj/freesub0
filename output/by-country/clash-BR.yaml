@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 (Brazil) 02 - wspnj
-  server: 151.244.213.27
+  server: 151.244.213.45
   port: 19999
   udp: true
   type: ss
@@ -26,7 +26,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 (Brazil) 04 - wspnj
-  server: 103.14.27.29
+  server: 151.244.213.27
   port: 19999
   udp: true
   type: ss
@@ -40,19 +40,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 (Brazil) 06 - wspnj
-  server: 140.99.164.184
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0a769f28-2789-49bf-97ce-e7d6bb736577
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 4EvWElXORymcSnAccMgLPWP3NJBhR9DQpTi3bfsUSk8
-    short-id: d99d912db48510d1
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇧🇷 巴西 (Brazil) 07 - wspnj
   server: 151.244.213.51
   port: 11371
   udp: true
@@ -63,8 +50,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 07 - wspnj
+  server: 151.244.213.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 08 - wspnj
-  server: 151.245.115.8
+  server: 103.14.27.207
   port: 1270
   udp: true
   type: vmess
@@ -75,8 +73,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 09 - wspnj
-  server: 151.244.213.60
-  port: 11371
+  server: 151.244.213.44
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -86,12 +84,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 10 - wspnj
-  server: 151.244.213.45
-  port: 19999
+  server: 151.244.213.62
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 11 - wspnj
   server: 151.244.213.24
   port: 11371
@@ -104,7 +106,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 12 - wspnj
-  server: 151.244.213.44
+  server: 103.88.232.55
   port: 1270
   udp: true
   type: vmess
@@ -115,7 +117,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 13 - wspnj
-  server: 103.14.27.207
+  server: 151.245.115.8
   port: 1270
   udp: true
   type: vmess
@@ -137,7 +139,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 15 - wspnj
-  server: 151.244.213.15
+  server: 151.244.213.60
   port: 11371
   udp: true
   type: vmess
@@ -148,29 +150,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 16 - wspnj
-  server: 151.244.213.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 17 - wspnj
-  server: 151.244.213.62
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 18 - wspnj
-  server: 151.244.213.33
+  server: 151.244.213.15
   port: 11371
   udp: true
   type: vmess
@@ -201,8 +181,6 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 14 - wspnj
   - 🇧🇷 巴西 (Brazil) 15 - wspnj
   - 🇧🇷 巴西 (Brazil) 16 - wspnj
-  - 🇧🇷 巴西 (Brazil) 17 - wspnj
-  - 🇧🇷 巴西 (Brazil) 18 - wspnj
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -224,7 +202,5 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 14 - wspnj
   - 🇧🇷 巴西 (Brazil) 15 - wspnj
   - 🇧🇷 巴西 (Brazil) 16 - wspnj
-  - 🇧🇷 巴西 (Brazil) 17 - wspnj
-  - 🇧🇷 巴西 (Brazil) 18 - wspnj
 rules:
 - MATCH,PROXIES
