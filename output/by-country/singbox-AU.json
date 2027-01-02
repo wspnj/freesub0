@@ -12,30 +12,9 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇦🇺 澳大利亚 (Australia) 02 - wspnj",
-      "server": "158.173.18.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇦🇺 澳大利亚 (Australia) 03 - wspnj",
       "server": "158.173.18.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇦🇺 澳大利亚 (Australia) 04 - wspnj",
-      "server": "158.173.18.208",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -51,9 +30,7 @@
       "outbounds": [
         "auto",
         "🇦🇺 澳大利亚 (Australia) 01 - wspnj",
-        "🇦🇺 澳大利亚 (Australia) 02 - wspnj",
-        "🇦🇺 澳大利亚 (Australia) 03 - wspnj",
-        "🇦🇺 澳大利亚 (Australia) 04 - wspnj"
+        "🇦🇺 澳大利亚 (Australia) 02 - wspnj"
       ]
     },
     {
@@ -61,9 +38,7 @@
       "tag": "auto",
       "outbounds": [
         "🇦🇺 澳大利亚 (Australia) 01 - wspnj",
-        "🇦🇺 澳大利亚 (Australia) 02 - wspnj",
-        "🇦🇺 澳大利亚 (Australia) 03 - wspnj",
-        "🇦🇺 澳大利亚 (Australia) 04 - wspnj"
+        "🇦🇺 澳大利亚 (Australia) 02 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
