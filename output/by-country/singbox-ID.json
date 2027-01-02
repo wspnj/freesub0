@@ -23,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -44,7 +44,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -69,8 +69,8 @@
     {
       "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 05 - wspnj",
-      "server": "87.229.48.6",
-      "server_port": 11371,
+      "server": "87.229.48.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -93,21 +93,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇩 印尼 (Indonesia) 07 - wspnj",
-      "server": "87.229.48.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇮🇩 印尼 (Indonesia) 08 - wspnj",
+      "tag": "🇮🇩 印尼 (Indonesia) 07 - wspnj",
       "server": "172.235.244.154",
       "server_port": 2443,
       "password": "b652305a-0c63-4527-8cb3-0ea582076124",
@@ -128,8 +115,7 @@
         "🇮🇩 印尼 (Indonesia) 04 - wspnj",
         "🇮🇩 印尼 (Indonesia) 05 - wspnj",
         "🇮🇩 印尼 (Indonesia) 06 - wspnj",
-        "🇮🇩 印尼 (Indonesia) 07 - wspnj",
-        "🇮🇩 印尼 (Indonesia) 08 - wspnj"
+        "🇮🇩 印尼 (Indonesia) 07 - wspnj"
       ]
     },
     {
@@ -142,8 +128,7 @@
         "🇮🇩 印尼 (Indonesia) 04 - wspnj",
         "🇮🇩 印尼 (Indonesia) 05 - wspnj",
         "🇮🇩 印尼 (Indonesia) 06 - wspnj",
-        "🇮🇩 印尼 (Indonesia) 07 - wspnj",
-        "🇮🇩 印尼 (Indonesia) 08 - wspnj"
+        "🇮🇩 印尼 (Indonesia) 07 - wspnj"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
